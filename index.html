@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow Pro</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+<div class="background">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<div class="container">
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <i class="fa-solid fa-layer-group"></i>
+            </div>
+
+            <div class="logo-text">
+                <h2>TaskFlow</h2>
+                <p>Productivity Dashboard</p>
+            </div>
+
+        </div>
+
+        <div class="header-right">
+
+            <button class="theme-btn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <div class="profile">
+
+                <img src="">
+
+                <div>
+
+                    <h4>Ahmed</h4>
+                    <span>Developer</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <h1>
+                Manage Your
+                <span>Tasks</span>
+                Like A Pro 🚀
+            </h1>
+
+            <p>
+
+                Organize your day,
+                increase productivity,
+                and never miss an important task again.
+
+            </p>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="circle one"></div>
+            <div class="circle two"></div>
+
+            <div class="glass-card">
+
+                <i class="fa-solid fa-list-check"></i>
+
+                <h3>Today's Progress</h3>
+
+                <h2 id="progressText">0%</h2>
+
+                <div class="progress">
+
+                    <span id="progressBar"></span>
+
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= DASHBOARD ================= -->
+
+    <section class="dashboard">
+
+        <div class="card">
+
+            <i class="fa-solid fa-list"></i>
+
+            <div>
+
+                <h2 id="allTasks">
+                    0
+                </h2>
+
+                <span>Total Tasks</span>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <div>
+
+                <h2 id="completed">
+                    0
+                </h2>
+
+                <span>Completed</span>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <div>
+
+                <h2 id="pending">
+                    0
+                </h2>
+
+                <span>Pending</span>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fa-solid fa-star"></i>
+
+            <div>
+
+                <h2 id="important">
+                    0
+                </h2>
+
+                <span>Important</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ADD TASK ================= -->
+
+    <section class="add-task">
+
+        <div class="input-box">
+
+            <i class="fa-solid fa-pen"></i>
+
+            <input
+            type="text"
+            class="input"
+            placeholder="What are you planning today?">
+
+        </div>
+
+        <button class="add">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Add Task
+
+        </button>
+            <select class="priority-select">
+
+                <option value="low">
+                    Low
+                </option>
+
+                <option value="medium">
+                    Medium
+                </option>
+
+                <option value="high">
+                    High
+                </option>
+
+            </select>
+
+    </section>
+        <!-- ================= SEARCH ================= -->
+
+    <section class="search-section">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+            type="text"
+            class="search"
+            placeholder="Search Tasks...">
+
+        </div>
+
+
+    </section>
+
+    <!-- ================= FILTERS ================= -->
+
+    <section class="filters">
+
+        <button class="filter active">
+            <i class="fa-solid fa-border-all"></i>
+            All
+        </button>
+
+        <button class="filter">
+            <i class="fa-solid fa-hourglass-half"></i>
+            Active
+        </button>
+
+        <button class="filter">
+            <i class="fa-solid fa-circle-check"></i>
+            Completed
+        </button>
+
+        <button class="filter">
+            <i class="fa-solid fa-star"></i>
+            Important
+        </button>
+
+    </section>
+
+    <!-- ================= ACTION BUTTONS ================= -->
+
+    <section class="actions">
+
+        <button class="clear-completed">
+
+            <i class="fa-solid fa-trash-can"></i>
+
+            Clear Completed
+
+        </button>
+
+        <button class="delete-all">
+
+            <i class="fa-solid fa-trash"></i>
+
+            Delete All
+
+        </button>
+
+    </section>
+
+    <!-- ================= TASKS ================= -->
+
+    <section class="tasks-section">
+
+        <div class="tasks-container">
+
+            <!-- Tasks Will Be Added Here -->
+
+        </div>
+
+    </section>
+
+    <!-- ================= EMPTY STATE ================= -->
+
+    <section class="empty-state">
+
+        <div class="empty-image">
+
+            <i class="fa-solid fa-clipboard-list"></i>
+
+        </div>
+
+        <h2>No Tasks Yet</h2>
+
+        <p>
+
+            Start by adding your first task
+            and organize your day like a pro.
+
+        </p>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+
+            Designed With ❤️ By
+            <span>Ahmed</span>
+
+        </p>
+
+    </footer>
+
+</div>
+
+<div class="edit-modal">
+
+    <div class="modal-box">
+
+        <h2>Edit Task ✏️</h2>
+
+        <input class="edit-input" type="text">
+
+        <div class="modal-buttons">
+
+            <button type="button" class="save-edit">
+                Save
+            </button>
+
+            <button type="button" class="cancel-edit">
+                Cancel
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="toast-container"></div>
+
+<script src="main.js"></script>
+
+
+
+</body>
+</html>
